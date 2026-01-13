@@ -1,0 +1,295 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+header{
+    background-color: rgb(41, 40, 40);
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav a{
+   text-decoration: none;
+   color: aliceblue;
+   display: inline-block;
+   padding: 10px;
+}
+header nav ul{
+    display: flex;
+    list-style: none;
+}
+header nav ul li{
+    margin-left: 10px;  
+    margin-right: 15px; 
+}
+header nav h2{
+    margin-left: 15px;
+    font-weight: 500;
+    font-size: 20px;
+}
+.m{
+    height: 100vh;
+    text-align: center;
+    /* position: relative; */
+    background-image: url(./d2f4dd0f-4f67-4b1c-9e3d-f73513c87c73.jfif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll;
+    background-size: cover;
+}
+.m .main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* position: relative; */
+    height: 85%;
+    color: aliceblue;
+    z-index: 5;
+}
+.m a{
+    display: inline-block;
+    z-index: 3;
+}
+.m .main h2,h1{
+    z-index: 3;
+}
+.m .main h2{
+    font-size: 50px;
+}
+.m .main h1{
+    font-weight: 900;
+    font-size: 100px;
+}
+.main::before{
+    content: " ";
+    background-color: rgba(0, 0, 0, .2);
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+}
+section .text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+section .cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+section .skills .cards .card{
+    width: 350px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-right: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+section .skills .cards .card h3{
+    font-size: 20px;
+    font-weight: 600;
+}
+section .Portfolio .cards  {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+section .Portfolio .cards .project img{
+     width: 500px;
+    height: 300px;
+    object-fit: cover;
+    width: 100;
+    
+}
+section .Portfolio .cards .project{
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    padding: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.216);
+    transition: ease 1s;
+
+}
+section .Portfolio .cards .project:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.about .timeline ul{
+    /* list-style: none;
+    padding: 0;
+    margin: 0; */
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    list-style: none;
+    padding: 0;
+}
+.about .timeline{
+    padding: 0 100px;
+    width: 100%;
+    position: relative;
+}
+.about .timeline .content {
+    /* width: 50%; */
+    position: relative;
+}
+.about .timeline::before{
+    position: absolute;
+    content: " ";
+    height: 100%;
+    width: 2px;
+    background-color: rgba(69, 69, 69, 0.381);
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+}
+.about .timeline ul li:nth-child(odd){
+    align-self: flex-start;
+    text-align: right;
+}
+.about .timeline ul li{
+    width: 50%;
+    position: relative;
+    margin-bottom: 50px;
+}
+.about .timeline ul li:nth-child(even){
+    align-self: flex-end;
+    text-align: left;
+    padding-left: 100px;
+}
+.about .timeline ul li .content:nth-child(odd){
+    margin-right: 100px;
+}
+.about .timeline ul li::before{
+    content: "";
+    background-color: black;
+    width: 130px;
+    height: 130px;
+    border: 4px solid rgba(105, 105, 105, 0.381);
+    border-radius: 100%;
+    position: absolute;
+    /* top: 0; */
+    
+}
+.about .timeline ul li:nth-child(odd)::before{
+   right: 0;
+   transform: translateX(50%);
+}
+.about .timeline ul li:nth-child(even)::before{
+   left: 0;
+   transform: translateX(-50%);
+}
+.about .timeline ul li:nth-child(1)::before{
+    background-image: url(./images/about-img-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.about .timeline ul li:nth-child(2)::before{
+    background-image: url(./images/about-img-2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.about .timeline ul li:nth-child(3)::before{
+    background-image: url(./images/about-img-3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.about .timeline ul li:nth-child(4)::before{
+    background-image: url(./images/about-img-4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.cv .big{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+.cv .big .profile1 img{
+    width: 250px;
+    height: 250px;
+    border-radius: 100%;
+    margin-bottom: 10px;
+}
+.cv .big .profile1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contact{
+    background-image: url(./images/contact-bg.jpeg);
+    background-size: cover;
+    background-position: center;
+    padding: 15px;
+}
+.contact .text{
+    color: white;
+    margin-top: 30px;
+}
+.contact .form1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contact .form1 .inputs div{
+    display: flex;
+    flex-direction: column;
+    /* width: 50%; */
+    border: none;
+    margin-bottom: 15px;
+    
+}
+.contact .form1 .inputs div input{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 400px;
+}
+.contact .form1 .center{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    height: 200px;
+}
+.contact .form1 .center textarea{
+    border: none;
+    width: 450px;
+    height: 160px;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+.contact .form1 .butt{
+    display: flex;
+    justify-content: center;
+}
+.contact .form1 button{
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: transparent;
+    color: white;
+    
+}
